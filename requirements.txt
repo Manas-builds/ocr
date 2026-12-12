@@ -1,0 +1,16 @@
+# Core (Docling pulls in torch and the TableFormer layout/table models, about 2-3 GB)
+docling>=2.55
+pandas>=2.0
+openpyxl
+
+# OCR backends: install the ones you want to compare
+easyocr            # English + Hindi
+ocrmac             # macOS Vision framework
+rapidocr           # ONNX; Latin/Chinese models by default
+onnxruntime
+# tesserocr        # needs the tesseract C library and TESSDATA_PREFIX
+#                  # The "tesseract" engine instead uses the CLI: brew install tesseract
+
+# Vision-language pipeline (granite-vlm / smoldocling-vlm), usually better on handwriting
+# docling[vlm]
+# mlx-vlm          # Apple silicon acceleration
